@@ -1,93 +1,93 @@
 {
-  "scraped_at": "2026-11-30T18:00:09.862939+00:00",
-  "total_items": 9920,
+  "scraped_at": "2026-12-02T00:52:16.503215+00:00",
+  "total_items": 9926,
   "sources_scraped": 18,
   "sources_successful": 18,
   "sources_failed": 0,
   "by_type": {
-    "mcp": 5311,
-    "skill": 4562,
+    "mcp": 5313,
+    "skill": 4566,
     "a2a": 47
   },
   "by_source": {
-    "smithery": 543,
-    "github": 9377
+    "smithery": 531,
+    "github": 9395
   },
   "by_category": {
-    "ai-ml": 6176,
+    "ai-ml": 6182,
     "general": 1374,
     "security": 379,
-    "testing": 345,
-    "documents": 338,
+    "testing": 351,
+    "documents": 333,
     "devops": 250,
-    "frontend": 244,
-    "code": 235,
+    "frontend": 246,
+    "code": 236,
     "backend": 233,
-    "data": 167,
-    "productivity": 116,
-    "communication": 63
+    "data": 166,
+    "productivity": 117,
+    "communication": 59
   },
   "by_source_type": {
     "smithery": {
       "mcp": 260,
-      "skill": 283
+      "skill": 271
     },
     "github": {
-      "skill": 4279,
-      "mcp": 5051,
+      "skill": 4295,
+      "mcp": 5053,
       "a2a": 47
     }
   },
   "top_repos": {
-    "sickn33/antigravity-awesome-skills": 3143,
+    "sickn33/antigravity-awesome-skills": 3159,
     "alirezarezvani/claude-skills": 351,
     "phuryn/pm-skills": 65,
     "LambdaTest/agent-skills": 49,
-    "anthropics/knowledge-work-plugins": 47,
     "deanpeters/Product-Manager-Skills": 46,
     "zebbern/claude-code-guide": 46,
+    "anthropics/knowledge-work-plugins": 39,
     "github/awesome-copilot": 34,
     "coreyhaines31/marketingskills": 31,
-    "openai/skills": 30,
+    "openai/skills": 31,
     "mrgoonie/claudekit-skills": 30,
     "anthropics/skills": 19,
     "google/skills": 19,
     "veniceai/skills": 19,
     "dreammis/social-auto-upload": 18,
     "davila7/claude-code-templates": 18,
-    "openclaw/openclaw": 17,
-    "Shubhamsaboo/awesome-llm-apps": 13,
+    "openclaw/openclaw": 13,
+    "Shubhamsaboo/awesome-llm-apps": 12,
     "realkimbarrett/advertising-skills": 12,
     "anthropics/claude-code": 10
   },
   "top_authors": {
-    "anthropics": 83,
+    "anthropics": 74,
     "openai": 41,
     "github": 35,
     "cyanheads": 35,
-    "openclaw": 26,
+    "openclaw": 23,
     "davila7": 18,
-    "shubhamsaboo": 13,
+    "shubhamsaboo": 12,
     "vercel": 10,
-    "pytorch": 8,
-    "cloudflare": 8,
+    "pytorch": 10,
+    "cloudflare": 9,
     "nexgendata-apify": 5,
     "bouch": 3,
     "composiohq": 3,
     "code-yeongyu": 3,
     "wshobson": 3,
+    "basedhardware": 3,
     "pipeworx": 2,
-    "upstash": 2,
     "smithery-ai": 2,
-    "ruvnet": 2,
-    "longbridge": 2
+    "longbridge": 2,
+    "langchain-ai": 2
   },
   "stars_stats": {
     "max": 419019,
     "min": 0,
-    "avg": 21194.28,
-    "with_stars": 4826,
-    "zero_stars": 5094
+    "avg": 21203.72,
+    "with_stars": 4830,
+    "zero_stars": 5096
   },
   "top_items": [
     {
@@ -111,25 +111,25 @@
     {
       "name": "academy-guide",
       "type": "skill",
-      "stars": 202701,
+      "stars": 203259,
       "source": "github"
     },
     {
       "name": "claude-api",
       "type": "skill",
-      "stars": 202701,
+      "stars": 203259,
       "source": "github"
     },
     {
       "name": "discernment-nudge",
       "type": "skill",
-      "stars": 202701,
+      "stars": 203259,
       "source": "github"
     },
     {
       "name": "template-skill",
       "type": "skill",
-      "stars": 202701,
+      "stars": 203259,
       "source": "github"
     },
     {
@@ -151,37 +151,13 @@
       "source": "smithery"
     },
     {
-      "name": "eightctl",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
       "name": "food-order",
       "type": "skill",
       "stars": 178203,
       "source": "smithery"
     },
     {
-      "name": "goplaces",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "himalaya",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
       "name": "imsg",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "local-places",
       "type": "skill",
       "stars": 178203,
       "source": "smithery"
@@ -253,12 +229,6 @@
       "source": "smithery"
     },
     {
-      "name": "release-note-generation",
-      "type": "skill",
-      "stars": 129153,
-      "source": "smithery"
-    },
-    {
       "name": "add-uint-support",
       "type": "skill",
       "stars": 97267,
@@ -278,6 +248,12 @@
     },
     {
       "name": "docstring",
+      "type": "skill",
+      "stars": 97267,
+      "source": "smithery"
+    },
+    {
+      "name": "metal-kernel",
       "type": "skill",
       "stars": 97267,
       "source": "smithery"
@@ -355,12 +331,6 @@
       "source": "smithery"
     },
     {
-      "name": "sprint-planner",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
       "name": "strategy-advisor",
       "type": "skill",
       "stars": 92956,
@@ -381,21 +351,51 @@
     {
       "name": "everything",
       "type": "mcp",
-      "stars": 92378,
+      "stars": 92421,
       "source": "github"
     },
     {
       "name": "filesystem",
       "type": "mcp",
-      "stars": 92378,
+      "stars": 92421,
       "source": "github"
+    },
+    {
+      "name": "memory",
+      "type": "mcp",
+      "stars": 92421,
+      "source": "github"
+    },
+    {
+      "name": "sequential-thinking",
+      "type": "mcp",
+      "stars": 92421,
+      "source": "github"
+    },
+    {
+      "name": "Brave Search",
+      "type": "mcp",
+      "stars": 87579,
+      "source": "smithery"
+    },
+    {
+      "name": "writing-dev-server-tests",
+      "type": "skill",
+      "stars": 87189,
+      "source": "smithery"
+    },
+    {
+      "name": "algorithmic-art",
+      "type": "skill",
+      "stars": 66293,
+      "source": "smithery"
     }
   ],
   "quality": {
-    "with_description": 9908,
-    "with_tags": 8165,
-    "with_repo": 9908,
-    "with_license": 3543,
+    "with_description": 9914,
+    "with_tags": 8167,
+    "with_repo": 9914,
+    "with_license": 3559,
     "verified": 17
   },
   "errors": []
