@@ -1,99 +1,105 @@
 {
-  "scraped_at": "2026-12-06T15:00:32.241706+00:00",
-  "total_items": 10080,
+  "scraped_at": "2026-12-07T18:04:58.576732+00:00",
+  "total_items": 10089,
   "sources_scraped": 18,
   "sources_successful": 18,
   "sources_failed": 0,
   "by_type": {
-    "mcp": 5316,
-    "skill": 4717,
+    "mcp": 5317,
+    "skill": 4725,
     "a2a": 47
   },
   "by_source": {
-    "smithery": 528,
-    "github": 9552
+    "smithery": 527,
+    "github": 9562
   },
   "by_category": {
-    "ai-ml": 6194,
-    "general": 1438,
-    "security": 383,
-    "testing": 375,
-    "documents": 343,
+    "ai-ml": 6195,
+    "general": 1441,
+    "security": 384,
+    "testing": 376,
+    "documents": 340,
+    "frontend": 256,
     "devops": 254,
-    "frontend": 253,
-    "code": 243,
+    "code": 245,
     "backend": 239,
-    "data": 177,
-    "productivity": 119,
-    "communication": 62
+    "data": 176,
+    "productivity": 120,
+    "communication": 63
   },
   "by_source_type": {
     "smithery": {
       "mcp": 260,
-      "skill": 268
+      "skill": 267
     },
     "github": {
-      "skill": 4449,
-      "mcp": 5056,
+      "skill": 4458,
+      "mcp": 5057,
       "a2a": 47
     }
   },
   "top_repos": {
-    "sickn33/antigravity-awesome-skills": 3312,
+    "sickn33/antigravity-awesome-skills": 3321,
     "alirezarezvani/claude-skills": 352,
     "phuryn/pm-skills": 65,
     "LambdaTest/agent-skills": 49,
     "deanpeters/Product-Manager-Skills": 46,
     "zebbern/claude-code-guide": 46,
-    "anthropics/knowledge-work-plugins": 43,
-    "github/awesome-copilot": 33,
+    "anthropics/knowledge-work-plugins": 42,
+    "github/awesome-copilot": 34,
     "coreyhaines31/marketingskills": 31,
     "mrgoonie/claudekit-skills": 30,
-    "openai/skills": 27,
+    "openai/skills": 28,
     "anthropics/skills": 19,
     "google/skills": 19,
     "veniceai/skills": 19,
     "dreammis/social-auto-upload": 18,
-    "openclaw/openclaw": 15,
-    "davila7/claude-code-templates": 15,
-    "Shubhamsaboo/awesome-llm-apps": 12,
+    "openclaw/openclaw": 16,
+    "davila7/claude-code-templates": 14,
+    "Shubhamsaboo/awesome-llm-apps": 13,
     "realkimbarrett/advertising-skills": 12,
     "anthropics/claude-code": 10
   },
   "top_authors": {
-    "anthropics": 80,
-    "openai": 36,
-    "cyanheads": 35,
-    "github": 34,
+    "anthropics": 78,
+    "openai": 39,
+    "cyanheads": 36,
+    "github": 35,
     "openclaw": 25,
-    "davila7": 15,
-    "shubhamsaboo": 12,
-    "vercel": 10,
-    "pytorch": 9,
-    "cloudflare": 7,
+    "davila7": 14,
+    "shubhamsaboo": 13,
+    "vercel": 9,
+    "pytorch": 8,
+    "cloudflare": 6,
     "nexgendata-apify": 5,
     "bouch": 3,
-    "code-yeongyu": 3,
+    "composiohq": 3,
     "wshobson": 3,
+    "basedhardware": 3,
     "pipeworx": 2,
     "upstash": 2,
+    "code-yeongyu": 2,
     "smithery-ai": 2,
-    "iofficeai": 2,
-    "longbridge": 2,
-    "langchain-ai": 2
+    "ruvnet": 2
   },
   "stars_stats": {
     "max": 419019,
     "min": 0,
-    "avg": 21751.93,
-    "with_stars": 4981,
-    "zero_stars": 5099
+    "avg": 21847.68,
+    "with_stars": 4989,
+    "zero_stars": 5100
   },
   "top_items": [
     {
       "name": "pipeworx gateway",
       "type": "mcp",
       "stars": 419019,
+      "source": "smithery"
+    },
+    {
+      "name": "test",
+      "type": "skill",
+      "stars": 242877,
       "source": "smithery"
     },
     {
@@ -105,25 +111,25 @@
     {
       "name": "academy-guide",
       "type": "skill",
-      "stars": 205007,
+      "stars": 205452,
       "source": "github"
     },
     {
       "name": "claude-api",
       "type": "skill",
-      "stars": 205007,
+      "stars": 205452,
       "source": "github"
     },
     {
       "name": "discernment-nudge",
       "type": "skill",
-      "stars": 205007,
+      "stars": 205452,
       "source": "github"
     },
     {
       "name": "template-skill",
       "type": "skill",
-      "stars": 205007,
+      "stars": 205452,
       "source": "github"
     },
     {
@@ -140,6 +146,12 @@
     },
     {
       "name": "coding-agent",
+      "type": "skill",
+      "stars": 178203,
+      "source": "smithery"
+    },
+    {
+      "name": "eightctl",
       "type": "skill",
       "stars": 178203,
       "source": "smithery"
@@ -163,12 +175,6 @@
       "source": "smithery"
     },
     {
-      "name": "imsg",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
       "name": "local-places",
       "type": "skill",
       "stars": 178203,
@@ -182,12 +188,6 @@
     },
     {
       "name": "obsidian",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "ordercli",
       "type": "skill",
       "stars": 178203,
       "source": "smithery"
@@ -211,9 +211,15 @@
       "source": "smithery"
     },
     {
-      "name": "n8n-conventions",
+      "name": "voice-call",
       "type": "skill",
-      "stars": 173703,
+      "stars": 178203,
+      "source": "smithery"
+    },
+    {
+      "name": "weather",
+      "type": "skill",
+      "stars": 178203,
       "source": "smithery"
     },
     {
@@ -232,6 +238,12 @@
       "name": "update-docs",
       "type": "skill",
       "stars": 137573,
+      "source": "smithery"
+    },
+    {
+      "name": "release-note-generation",
+      "type": "skill",
+      "stars": 129153,
       "source": "smithery"
     },
     {
@@ -254,12 +266,6 @@
     },
     {
       "name": "docstring",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "metal-kernel",
       "type": "skill",
       "stars": 97267,
       "source": "smithery"
@@ -355,47 +361,41 @@
       "source": "smithery"
     },
     {
+      "name": "visualization-expert",
+      "type": "skill",
+      "stars": 92956,
+      "source": "smithery"
+    },
+    {
       "name": "everything",
       "type": "mcp",
-      "stars": 92595,
+      "stars": 92626,
       "source": "github"
     },
     {
       "name": "filesystem",
       "type": "mcp",
-      "stars": 92595,
+      "stars": 92626,
       "source": "github"
     },
     {
       "name": "memory",
       "type": "mcp",
-      "stars": 92595,
+      "stars": 92626,
       "source": "github"
     },
     {
       "name": "sequential-thinking",
       "type": "mcp",
-      "stars": 92595,
+      "stars": 92626,
       "source": "github"
-    },
-    {
-      "name": "Brave Search",
-      "type": "mcp",
-      "stars": 87579,
-      "source": "smithery"
-    },
-    {
-      "name": "writing-dev-server-tests",
-      "type": "skill",
-      "stars": 87189,
-      "source": "smithery"
     }
   ],
   "quality": {
-    "with_description": 10068,
-    "with_tags": 8254,
-    "with_repo": 10068,
-    "with_license": 3713,
+    "with_description": 10077,
+    "with_tags": 8256,
+    "with_repo": 10077,
+    "with_license": 3722,
     "verified": 17
   },
   "errors": []
