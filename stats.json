@@ -1,402 +1,376 @@
 {
-  "scraped_at": "2026-12-16T16:35:32.988165+00:00",
-  "total_items": 10674,
+  "scraped_at": "2026-12-17T12:13:30.197509+00:00",
+  "total_items": 10158,
   "sources_scraped": 18,
   "sources_successful": 18,
   "sources_failed": 0,
   "by_type": {
-    "mcp": 5329,
-    "skill": 5298,
+    "skill": 5042,
+    "mcp": 5069,
     "a2a": 47
   },
   "by_source": {
-    "smithery": 535,
-    "github": 10139
+    "github": 10158
   },
   "by_category": {
-    "ai-ml": 6320,
-    "general": 1714,
-    "testing": 430,
-    "security": 392,
-    "documents": 362,
-    "frontend": 282,
-    "code": 278,
-    "devops": 261,
-    "backend": 258,
-    "data": 188,
-    "productivity": 127,
-    "communication": 62
+    "ai-ml": 6077,
+    "general": 1637,
+    "testing": 411,
+    "security": 372,
+    "documents": 317,
+    "frontend": 275,
+    "code": 249,
+    "devops": 248,
+    "backend": 238,
+    "data": 166,
+    "productivity": 115,
+    "communication": 53
   },
   "by_source_type": {
-    "smithery": {
-      "mcp": 261,
-      "skill": 274
-    },
     "github": {
-      "skill": 5024,
-      "mcp": 5068,
+      "skill": 5042,
+      "mcp": 5069,
       "a2a": 47
     }
   },
   "top_repos": {
-    "sickn33/antigravity-awesome-skills": 3801,
-    "alirezarezvani/claude-skills": 352,
+    "sickn33/antigravity-awesome-skills": 3802,
+    "alirezarezvani/claude-skills": 351,
     "phuryn/pm-skills": 65,
     "LambdaTest/agent-skills": 48,
     "deanpeters/Product-Manager-Skills": 46,
     "zebbern/claude-code-guide": 46,
-    "anthropics/knowledge-work-plugins": 42,
-    "github/awesome-copilot": 33,
-    "openai/skills": 32,
     "coreyhaines31/marketingskills": 31,
     "mrgoonie/claudekit-skills": 30,
-    "anthropics/skills": 19,
+    "anthropics/skills": 20,
     "google/skills": 19,
     "veniceai/skills": 19,
     "dreammis/social-auto-upload": 18,
-    "openclaw/openclaw": 16,
-    "davila7/claude-code-templates": 16,
-    "Shubhamsaboo/awesome-llm-apps": 13,
     "realkimbarrett/advertising-skills": 12,
-    "anthropics/claude-code": 10
+    "vercel-labs/agent-skills": 9,
+    "muratcankoylan/Agent-Skills-for-Context-Engineering": 8,
+    "NeoLabHQ/context-engineering-kit": 8,
+    "czlonkowski/n8n-skills": 7,
+    "postgres-ai/postgresai": 7,
+    "modelcontextprotocol/servers": 5,
+    "GarethManning/education-agent-skills": 5
   },
-  "top_authors": {
-    "anthropics": 77,
-    "openai": 42,
-    "cyanheads": 37,
-    "github": 34,
-    "openclaw": 26,
-    "davila7": 16,
-    "shubhamsaboo": 13,
-    "pytorch": 10,
-    "vercel": 9,
-    "cloudflare": 6,
-    "nexgendata-apify": 5,
-    "bouch": 3,
-    "code-yeongyu": 3,
-    "pipeworx": 2,
-    "upstash": 2,
-    "composiohq": 2,
-    "smithery-ai": 2,
-    "ruvnet": 2,
-    "longbridge": 2,
-    "langchain-ai": 2
-  },
+  "top_authors": {},
   "stars_stats": {
-    "max": 419019,
+    "max": 208912,
     "min": 0,
-    "avg": 23478.13,
-    "with_stars": 5563,
-    "zero_stars": 5111
+    "avg": 23860.63,
+    "with_stars": 5046,
+    "zero_stars": 5112
   },
   "top_items": [
     {
-      "name": "pipeworx gateway",
-      "type": "mcp",
-      "stars": 419019,
-      "source": "smithery"
-    },
-    {
-      "name": "SparkForge",
-      "type": "mcp",
-      "stars": 219896,
-      "source": "smithery"
-    },
-    {
       "name": "academy-guide",
       "type": "skill",
-      "stars": 208650,
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "algorithmic-art",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "brand-guidelines",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "canvas-design",
+      "type": "skill",
+      "stars": 208912,
       "source": "github"
     },
     {
       "name": "claude-api",
       "type": "skill",
-      "stars": 208650,
+      "stars": 208912,
       "source": "github"
     },
     {
       "name": "discernment-nudge",
       "type": "skill",
-      "stars": 208650,
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "doc-coauthoring",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "docx",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "frontend-design",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "internal-comms",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "mcp-builder",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "pdf",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "pptx",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "skill-creator",
+      "type": "skill",
+      "stars": 208912,
+      "source": "github"
+    },
+    {
+      "name": "slack-gif-creator",
+      "type": "skill",
+      "stars": 208912,
       "source": "github"
     },
     {
       "name": "template-skill",
       "type": "skill",
-      "stars": 208650,
+      "stars": 208912,
       "source": "github"
     },
     {
-      "name": "apple-notes",
+      "name": "theme-factory",
       "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
+      "stars": 208912,
+      "source": "github"
     },
     {
-      "name": "blogwatcher",
+      "name": "web-artifacts-builder",
       "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
+      "stars": 208912,
+      "source": "github"
     },
     {
-      "name": "coding-agent",
+      "name": "webapp-testing",
       "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
+      "stars": 208912,
+      "source": "github"
     },
     {
-      "name": "eightctl",
+      "name": "xlsx",
       "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "food-order",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "imsg",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "local-places",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "nano-pdf",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "obsidian",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "ordercli",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "sonoscli",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "trello",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "video-frames",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "voice-call",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "weather",
-      "type": "skill",
-      "stars": 178203,
-      "source": "smithery"
-    },
-    {
-      "name": "n8n-conventions",
-      "type": "skill",
-      "stars": 173703,
-      "source": "smithery"
-    },
-    {
-      "name": "bird",
-      "type": "skill",
-      "stars": 143701,
-      "source": "smithery"
-    },
-    {
-      "name": "cache-components",
-      "type": "skill",
-      "stars": 137573,
-      "source": "smithery"
-    },
-    {
-      "name": "update-docs",
-      "type": "skill",
-      "stars": 137573,
-      "source": "smithery"
-    },
-    {
-      "name": "release-note-generation",
-      "type": "skill",
-      "stars": 129153,
-      "source": "smithery"
-    },
-    {
-      "name": "add-uint-support",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "aoti-debug",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "at-dispatch-v2",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "docstring",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "pr-review",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "pyrefly-type-coverage",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "triaging-issues",
-      "type": "skill",
-      "stars": 97267,
-      "source": "smithery"
-    },
-    {
-      "name": "academic-researcher",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "data-analyst",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "decision-helper",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "editor",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "email-drafter",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "fact-checker",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "fullstack-developer",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "project-planner",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "python-expert",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "sprint-planner",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "strategy-advisor",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "technical-writer",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
-    },
-    {
-      "name": "visualization-expert",
-      "type": "skill",
-      "stars": 92956,
-      "source": "smithery"
+      "stars": 208912,
+      "source": "github"
     },
     {
       "name": "everything",
       "type": "mcp",
-      "stars": 92935,
+      "stars": 92958,
       "source": "github"
     },
     {
       "name": "filesystem",
       "type": "mcp",
-      "stars": 92935,
+      "stars": 92958,
       "source": "github"
     },
     {
       "name": "memory",
       "type": "mcp",
-      "stars": 92935,
+      "stars": 92958,
       "source": "github"
     },
     {
       "name": "sequential-thinking",
       "type": "mcp",
-      "stars": 92935,
+      "stars": 92958,
+      "source": "github"
+    },
+    {
+      "name": "00-andruia-consultant",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "007",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "10-andruia-skill-smith",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "20-andruia-niche-intelligence",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "2d-games",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "2slides-ppt-generator",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "360-feedback-system",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "3d-games",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "3d-science-shorts",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "3d-ui",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "3d-web-experience",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "60fps-animation",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "a2a",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "a2a-card-lint",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "a4a",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "a7s-analytics",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "aas-compose-stack",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "aas-discover",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "aas-review-stack",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "ab-test-setup",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "ab-testing",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "accept-session",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "acceptance-orchestrator",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "access-matrix",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "access-review",
+      "type": "skill",
+      "stars": 51647,
+      "source": "github"
+    },
+    {
+      "name": "accessibility-compliance-accessibility-audit",
+      "type": "skill",
+      "stars": 51647,
       "source": "github"
     }
   ],
   "quality": {
-    "with_description": 10662,
-    "with_tags": 8505,
-    "with_repo": 10662,
-    "with_license": 4202,
-    "verified": 17
+    "with_description": 10150,
+    "with_tags": 8014,
+    "with_repo": 10158,
+    "with_license": 4204,
+    "verified": 0
   },
   "errors": []
 }
