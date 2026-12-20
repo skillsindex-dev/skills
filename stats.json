@@ -1,40 +1,40 @@
 {
-  "scraped_at": "2026-12-19T11:20:43.105488+00:00",
-  "total_items": 10193,
+  "scraped_at": "2026-12-20T11:28:50.942807+00:00",
+  "total_items": 10208,
   "sources_scraped": 18,
   "sources_successful": 18,
   "sources_failed": 0,
   "by_type": {
-    "skill": 5077,
+    "skill": 5092,
     "mcp": 5069,
     "a2a": 47
   },
   "by_source": {
-    "github": 10193
+    "github": 10208
   },
   "by_category": {
-    "ai-ml": 6086,
-    "general": 1647,
+    "ai-ml": 6093,
+    "general": 1651,
     "testing": 411,
     "security": 372,
     "documents": 317,
-    "frontend": 275,
-    "devops": 251,
+    "frontend": 276,
+    "devops": 252,
     "code": 250,
     "backend": 243,
     "data": 167,
-    "productivity": 119,
+    "productivity": 121,
     "communication": 55
   },
   "by_source_type": {
     "github": {
-      "skill": 5077,
+      "skill": 5092,
       "mcp": 5069,
       "a2a": 47
     }
   },
   "top_repos": {
-    "sickn33/antigravity-awesome-skills": 3837,
+    "sickn33/antigravity-awesome-skills": 3852,
     "alirezarezvani/claude-skills": 351,
     "phuryn/pm-skills": 65,
     "LambdaTest/agent-skills": 48,
@@ -57,319 +57,319 @@
   },
   "top_authors": {},
   "stars_stats": {
-    "max": 209675,
+    "max": 210042,
     "min": 0,
-    "avg": 24019.92,
-    "with_stars": 5081,
+    "avg": 24295.21,
+    "with_stars": 5096,
     "zero_stars": 5112
   },
   "top_items": [
     {
       "name": "academy-guide",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "algorithmic-art",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "brand-guidelines",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "canvas-design",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "claude-api",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "discernment-nudge",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "doc-coauthoring",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "docx",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "frontend-design",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "internal-comms",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "mcp-builder",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "pdf",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "pptx",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "skill-creator",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "slack-gif-creator",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "template-skill",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "theme-factory",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "web-artifacts-builder",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "webapp-testing",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "xlsx",
       "type": "skill",
-      "stars": 209675,
+      "stars": 210042,
       "source": "github"
     },
     {
       "name": "everything",
       "type": "mcp",
-      "stars": 93009,
+      "stars": 93021,
       "source": "github"
     },
     {
       "name": "filesystem",
       "type": "mcp",
-      "stars": 93009,
+      "stars": 93021,
       "source": "github"
     },
     {
       "name": "memory",
       "type": "mcp",
-      "stars": 93009,
+      "stars": 93021,
       "source": "github"
     },
     {
       "name": "sequential-thinking",
       "type": "mcp",
-      "stars": 93009,
+      "stars": 93021,
       "source": "github"
     },
     {
       "name": "00-andruia-consultant",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "007",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "10-andruia-skill-smith",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "20-andruia-niche-intelligence",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "2d-games",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "2slides-ppt-generator",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "360-feedback-system",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "3d-games",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "3d-science-shorts",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "3d-ui",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "3d-web-experience",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "60fps-animation",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "a2a",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "a2a-card-lint",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "a4a",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "a7s-analytics",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "aas-compose-stack",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "aas-discover",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "aas-review-stack",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "ab-test-setup",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "ab-testing",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "accept-session",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "acceptance-orchestrator",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "access-matrix",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "access-review",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     },
     {
       "name": "accessibility-compliance-accessibility-audit",
       "type": "skill",
-      "stars": 51796,
+      "stars": 52407,
       "source": "github"
     }
   ],
   "quality": {
-    "with_description": 10185,
-    "with_tags": 8037,
-    "with_repo": 10193,
-    "with_license": 4239,
+    "with_description": 10200,
+    "with_tags": 8049,
+    "with_repo": 10208,
+    "with_license": 4254,
     "verified": 0
   },
   "errors": []
